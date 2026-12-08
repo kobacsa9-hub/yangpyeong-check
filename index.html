@@ -1,0 +1,169 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>우리 집, 양성화 대상일까요? | 더양평행정사</title>
+<meta name="description" content="위반건축물 양성화 대상 여부를 여섯 가지 질문으로 간이 확인하세요. 더양평행정사 010-8998-4485">
+<meta name="theme-color" content="#16305c">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700;900&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#14233d;--sub:#51607a;--paper:#f3f5f9;--card:#fff;--line:#d5dbe6;--accent:#d35f1a;--navy:#16305c;--ok:#1c7a4a;--okbg:#e4f4ea;--warn:#96610a;--warnbg:#fbf0d6;--no:#a8322c;--nobg:#fbe6e3;--body:"Noto Sans KR","Malgun Gothic",sans-serif}
+*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--body);font-size:16px;line-height:1.65;word-break:keep-all}
+main{max-width:680px;margin:0 auto;padding:28px 18px 56px;display:flex;flex-direction:column;gap:22px}
+h1,h2,p{margin-top:0}h1,h2{text-wrap:balance}
+.top .brand{font-size:14px;font-weight:700;color:var(--navy);letter-spacing:.02em}
+.top h1{font-size:clamp(28px,7vw,38px);font-weight:900;line-height:1.25;margin:6px 0 0}
+.top h1 em{font-style:normal;color:var(--accent)}.top p{margin:10px 0 0;color:var(--sub)}
+.period{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}.period span{background:var(--card);border:1px solid var(--line);border-radius:999px;padding:5px 13px;font-size:13px}
+.q{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px 18px 20px}
+.q h2{font-size:19px;font-weight:700;display:flex;gap:10px;align-items:baseline;margin:0}
+.q h2 b{color:var(--accent)}.hint{margin:4px 0 12px;color:var(--sub);font-size:14px}
+.opts{display:flex;flex-wrap:wrap;gap:8px}.opts button{border:1.5px solid var(--line);background:var(--paper);color:var(--ink);border-radius:10px;padding:10px 14px;min-height:46px;cursor:pointer;font:inherit;font-weight:500;text-align:left}
+.opts button:hover{border-color:var(--navy)}.opts button[aria-pressed="true"]{background:var(--navy);border-color:var(--navy);color:#fff;font-weight:700}
+#q4wait{color:var(--sub);font-size:14px;margin:0}
+.result{border-radius:16px;padding:20px;border:2px solid var(--line);background:var(--card)}
+.result .tag{display:inline-block;font-size:13px;font-weight:700;border-radius:999px;padding:4px 12px;background:var(--paper);color:var(--sub)}
+.result h2{font-size:clamp(22px,5.5vw,27px);font-weight:900;line-height:1.35;margin:10px 0 0}
+.result ul{margin:12px 0 0;padding-left:20px}.result li{margin:4px 0}.result.ok{border-color:var(--ok);background:var(--okbg)}.result.ok .tag{background:var(--ok);color:#fff}
+.result.warn{border-color:var(--warn);background:var(--warnbg)}.result.warn .tag{background:var(--warn);color:#fff}
+.result.no{border-color:var(--no);background:var(--nobg)}.result.no .tag{background:var(--no);color:#fff}
+.result .note{margin:14px 0 0;font-size:14px;color:var(--sub)}
+.ask{background:var(--navy);color:#fff;border-radius:16px;padding:22px 20px}.ask h2{font-size:21px;font-weight:900;margin:0}
+.ask p{margin:8px 0 0}.contact{display:grid;grid-template-columns:1fr;gap:10px;margin-top:16px}
+.contact a,.contact button{display:block;background:#fff;color:var(--ink);border:0;border-radius:12px;padding:13px 15px;text-decoration:none;text-align:left;cursor:pointer;min-height:62px;font:inherit}
+.contact small{display:block;font-size:13px;color:var(--sub)}.contact strong{font-size:19px;font-weight:900}
+#copied{margin:10px 0 0;font-size:14px;min-height:1.6em}
+.fine{font-size:13px;color:var(--sub)}.fine h2{font-size:14px;color:var(--ink);margin-bottom:4px}.fine ul{margin:0;padding-left:18px}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+@media(max-width:420px){main{padding:20px 12px 40px;gap:16px}.q{padding:16px 14px}.opts button{font-size:14px}}
+</style>
+</head>
+<body>
+<main>
+<header class="top">
+  <div class="brand">더양평행정사</div>
+  <h1>우리 집, <em>양성화 대상</em>일까요?</h1>
+  <p>여섯 가지만 고르면 바로 알 수 있습니다. 무료이고, 이름이나 연락처를 적지 않습니다.</p>
+  <div class="period"><span>신고 시작 2026. 12. 17.</span><span>신고 마감 2028. 6. 16.</span><span>기간이 지나면 신청 불가</span></div>
+</header>
+
+<section class="q" id="q1"><h2><b>1</b>어떤 건물인가요?</h2><p class="hint">건축물대장의 용도를 기준으로 고르세요.</p>
+<div class="opts" data-k="type">
+<button type="button" data-v="dasedae">다세대주택 (빌라)</button><button type="button" data-v="dagagu">다가구주택</button><button type="button" data-v="dandok">단독주택</button><button type="button" data-v="geunsaeng">상가주택·근린생활시설</button><button type="button" data-v="apt">아파트·오피스텔</button><button type="button" data-v="unknown">모르겠어요</button></div></section>
+
+<section class="q" id="q2"><h2><b>2</b>위반한 부분은 언제 지어졌나요?</h2><p class="hint">옥탑, 확장한 베란다 등 허가 없이 지은 부분이 사실상 완성된 때입니다.</p>
+<div class="opts" data-k="built"><button type="button" data-v="before">2023년 12월 31일 이전</button><button type="button" data-v="after">2024년 이후</button><button type="button" data-v="unknown">모르겠어요</button></div></section>
+
+<section class="q" id="q3"><h2><b>3</b>건물의 절반 이상을 주거용으로 쓰나요?</h2><p class="hint">전체 연면적 가운데 집으로 쓰는 면적의 비율입니다.</p>
+<div class="opts" data-k="resi"><button type="button" data-v="yes">네, 절반 이상</button><button type="button" data-v="no">아니요, 절반 미만</button><button type="button" data-v="unknown">모르겠어요</button></div></section>
+
+<section class="q" id="q4"><h2><b>4</b>면적은 얼마나 되나요?</h2><p class="hint" id="q4hint">1번에서 건물 유형을 고르면 해당하는 면적 기준이 나옵니다.</p>
+<p id="q4wait">먼저 1번을 골라 주세요.</p><div class="opts" data-k="area" id="q4opts" hidden></div></section>
+
+<section class="q" id="q5"><h2><b>5</b>어떤 위반인가요?</h2><p class="hint">해당하는 것을 모두 고르세요. 결과에는 영향이 없고, 문의할 때 함께 전달됩니다.</p>
+<div class="opts" data-k="viol" data-multi="1">
+<button type="button" data-v="옥탑 증축">옥탑 증축</button><button type="button" data-v="베란다·발코니 확장">베란다·발코니 확장</button><button type="button" data-v="방 쪼개기(가구 수 증가)">방 쪼개기</button><button type="button" data-v="용도 변경(상가를 집으로)">상가를 집으로 사용</button><button type="button" data-v="기타">기타</button></div></section>
+
+<section class="q" id="q6"><h2><b>6</b>건물이 선 땅은 누구 것인가요?</h2><p class="hint">신고하려면 대지의 소유권이나 사용할 권리를 증명해야 합니다.</p>
+<div class="opts" data-k="land"><button type="button" data-v="own">내 땅이거나 사용 권리가 있음</button><button type="button" data-v="other">남의 땅·국공유지에 걸쳐 있음</button><button type="button" data-v="unknown">모르겠어요</button></div></section>
+
+<section class="result" id="result" aria-live="polite">
+<span class="tag" id="rtag">결과</span><h2 id="rtitle">질문에 답하면 결과가 여기에 나옵니다.</h2>
+<ul id="rlist"><li>1, 2, 3, 4, 6번 질문이 결과를 정합니다.</li></ul><p class="note" id="rnote"></p>
+</section>
+
+<section class="ask">
+<h2>더 궁금하거나 신고를 맡기려면</h2>
+<p>건물마다 조건이 다릅니다. 위에서 고른 내용을 알려 주시면 더양평행정사에서 대상 여부와 절차를 확인해 드립니다.</p>
+<div class="contact">
+<a href="tel:01089984485"><small>전화 문의</small><strong>010-8998-4485 전화하기</strong></a>
+<button type="button" id="copy"><small>문자·카카오톡에 붙여 넣기</small><strong>내 답변 복사하기</strong></button>
+</div><p id="copied" role="status"></p>
+</section>
+
+<footer class="fine"><h2>이 확인에 대하여</h2><ul>
+<li>이 페이지는 원본 자가진단 페이지의 간이 판정 흐름을 참고한 안내용 도구이며, 법적 효력이 있는 판정이 아닙니다.</li>
+<li>실제 적용 여부는 관련 법령과 시행 시점의 기준, 제외 구역 해당 여부, 구조 안전, 방화·위생, 도로 기준, 지자체 조례 및 관계기관 확인이 필요합니다.</li>
+<li>최종 대상 여부와 신청 가능 여부는 관할 행정기관 및 관계 전문가의 검토를 거쳐야 합니다.</li>
+</ul></footer>
+</main>
+
+<script>
+(function(){
+  const st={type:null,built:null,resi:null,area:null,land:null,viol:[]};
+  const areaOpts={
+    dasedae:{hint:"다세대주택은 한 세대의 전용면적이 기준입니다.",o:[["in","세대당 전용 85㎡ 이하 (약 25평)"],["over","85㎡ 초과"],["unknown","모르겠어요"]]},
+    dagagu:{hint:"다가구주택은 건물 전체 연면적이 기준입니다.",o:[["in","연면적 660㎡ 이하 (약 200평)"],["over","660㎡ 초과"],["unknown","모르겠어요"]]},
+    dandok:{hint:"단독주택은 건물 전체 연면적이 기준입니다.",o:[["in","연면적 165㎡ 이하 (약 50평)"],["mid","165㎡ 초과 330㎡ 이하"],["over","330㎡ 초과"],["unknown","모르겠어요"]]},
+    geunsaeng:{hint:"주거로 쓰는 부분의 유형에 따라 기준이 달라집니다.",o:[["unknown","건축사 확인이 필요해요"]]},
+    unknown:{hint:"건물 유형에 따라 면적 기준이 달라집니다.",o:[["unknown","모르겠어요"]]},
+    apt:{hint:"아파트·오피스텔은 면적과 관계없이 아래 결과를 확인하세요.",o:[["unknown","해당 없음"]]}
+  };
+  const labels={
+    type:{dasedae:"다세대주택",dagagu:"다가구주택",dandok:"단독주택",geunsaeng:"상가주택·근린생활시설",apt:"아파트·오피스텔",unknown:"모름"},
+    built:{before:"2023.12.31 이전",after:"2024년 이후",unknown:"모름"},
+    resi:{yes:"절반 이상 주거",no:"절반 미만",unknown:"모름"},
+    land:{own:"본인 땅 또는 사용 권리 있음",other:"남의 땅·국공유지에 걸침",unknown:"모름"}
+  };
+  const $=id=>document.getElementById(id);
+  function areaLabel(){const a=areaOpts[st.type];if(!a||!st.area)return "미응답";const found=a.o.find(x=>x[0]===st.area);return found?found[1]:"미응답";}
+  function buildArea(){
+    const a=areaOpts[st.type],box=$("q4opts");st.area=null;box.innerHTML="";
+    a.o.forEach(o=>{const b=document.createElement("button");b.type="button";b.dataset.v=o[0];b.textContent=o[1];b.setAttribute("aria-pressed","false");box.appendChild(b)});
+    if(a.o.length===1){st.area=a.o[0][0];box.firstChild.setAttribute("aria-pressed","true")}
+    $("q4hint").textContent=a.hint;$("q4wait").hidden=true;box.hidden=false;
+  }
+  function judge(){
+    const no=[],chk=[],ok=[];
+    if(st.type==="apt")no.push("아파트·오피스텔은 원본 자가진단에서 대상 유형(다세대·다가구·단독주택)이 아닌 것으로 분류합니다.");
+    if(st.built==="after")no.push("원본 자가진단은 2023년 12월 31일까지 사실상 완공된 건축물을 기준으로 합니다.");
+    if(st.resi==="no")no.push("원본 자가진단은 연면적의 절반 이상을 주거용으로 쓰는 건축물을 기준으로 합니다.");
+    if(st.area==="over")no.push("면적이 원본 자가진단의 건물 유형별 기준을 넘습니다.");
+    if(st.type==="geunsaeng")chk.push("상가주택·근린생활시설은 주거로 쓰는 부분의 유형에 따라 포함될 수 있어 도면 확인이 필요합니다.");
+    if(st.type==="unknown")chk.push("건축물대장으로 건물 유형부터 확인해야 합니다.");
+    if(st.built==="unknown")chk.push("완공 시점을 항공사진, 과세 자료 등으로 확인해야 합니다.");
+    if(st.resi==="unknown")chk.push("주거용 면적 비율을 도면으로 확인해야 합니다.");
+    if(st.area==="unknown"&&!["apt","geunsaeng","unknown"].includes(st.type))chk.push("면적을 건축물대장과 실측으로 확인해야 합니다.");
+    if(st.area==="mid")chk.push("단독주택 165㎡ 초과 330㎡ 이하는 해당 지자체 조례가 허용하는지 확인해야 합니다.");
+    if(st.land==="other")chk.push("대지의 소유권이나 사용 권리를 증명할 수 있어야 신고할 수 있습니다.");
+    if(st.land==="unknown")chk.push("대지 경계와 권리 관계를 확인해야 합니다.");
+    if(st.built==="before")ok.push("완공 시점 기준을 충족하는 것으로 표시되었습니다.");
+    if(st.resi==="yes")ok.push("주거용 비율 기준을 충족하는 것으로 표시되었습니다.");
+    if(st.area==="in")ok.push("면적 기준 안에 있는 것으로 표시되었습니다.");
+    if(st.land==="own")ok.push("대지 권리 요건을 갖춘 것으로 표시되었습니다.");
+    return {no,chk,ok};
+  }
+  function render(){
+    const need=["type","built","resi","area","land"],left=need.filter(k=>!st[k]).length;
+    const j=judge(),r=$("result");let cls="",tag,title,items,note="";
+    if(j.no.length){cls="no";tag="대상 아님 가능성";title="이번 특별법의 대상이 아닐 가능성이 큽니다.";items=j.no;note="간이 확인 결과입니다. 예외나 다른 정리 방법이 있는지 문의를 통해 확인해 보세요."}
+    else if(left){tag="남은 질문 "+left+"개";title="질문에 답하면 결과가 여기에 나옵니다.";items=j.ok.concat(j.chk);if(!items.length)items=["1, 2, 3, 4, 6번 질문이 결과를 정합니다."]}
+    else if(j.chk.length){cls="warn";tag="추가 확인 필요";title="대상일 수 있습니다. 몇 가지를 더 확인해야 합니다.";items=j.chk;note="아래 전화번호로 선택한 내용을 알려주시면 확인을 도와드리겠습니다."}
+    else{cls="ok";tag="대상 가능성 높음";title="양성화 대상일 가능성이 높습니다.";items=j.ok;note="구조 안전, 제외 구역 등은 현장과 서류로 최종 확인해야 합니다. 이 결과는 법적 확정 판정이 아닙니다."}
+    r.className="result"+(cls?" "+cls:"");$("rtag").textContent=tag;$("rtitle").textContent=title;$("rnote").textContent=note;
+    const ul=$("rlist");ul.innerHTML="";items.forEach(t=>{const li=document.createElement("li");li.textContent=t;ul.appendChild(li)});
+  }
+  function summary(){
+    return ["[양성화 대상 확인 문의]","건물 유형: "+(labels.type[st.type]||"미응답"),"완공 시점: "+(labels.built[st.built]||"미응답"),"주거 비율: "+(labels.resi[st.resi]||"미응답"),"면적: "+areaLabel(),"위반 내용: "+(st.viol.length?st.viol.join(", "):"미응답"),"대지: "+(labels.land[st.land]||"미응답"),"간이 결과: "+$("rtag").textContent,"건물 주소: ","연락 가능한 시간: ","문의처: 더양평행정사 010-8998-4485"].join("\n");
+  }
+  document.querySelectorAll(".opts").forEach(box=>{
+    box.querySelectorAll("button").forEach(b=>b.setAttribute("aria-pressed","false"));
+    box.addEventListener("click",e=>{
+      const b=e.target.closest("button");if(!b)return;const k=box.dataset.k,v=b.dataset.v;
+      if(box.dataset.multi){const i=st.viol.indexOf(v);if(i<0)st.viol.push(v);else st.viol.splice(i,1);b.setAttribute("aria-pressed",i<0?"true":"false")}
+      else{st[k]=v;box.querySelectorAll("button").forEach(x=>x.setAttribute("aria-pressed",x===b?"true":"false"));if(k==="type")buildArea()}
+      render();
+    });
+  });
+  $("copy").addEventListener("click",async()=>{
+    const msg=$("copied");
+    try{await navigator.clipboard.writeText(summary());msg.textContent="복사했습니다. 문자나 카카오톡에 붙여 넣어 보내 주세요."}
+    catch(e){msg.textContent="자동 복사가 되지 않습니다. 선택 결과를 확인한 뒤 전화 010-8998-4485로 문의해 주세요."}
+  });
+  render();
+})();
+</script>
+</body>
+</html>
